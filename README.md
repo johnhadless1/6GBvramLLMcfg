@@ -21,6 +21,33 @@ the GTX 1660 SUPER are just processing speed, or something like that. Optimized 
 optimizing myself; just quite new to something like this.) Made for *away from computer* and
 *using/daily on computer*.
 
+## Paste-Go command (away.sh cfg)
+```bash
+./llama.cpp/llama-server \
+  --model <CHANGE THIS>/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf \
+  --port 12345 \
+  --alias qwen4-35b-a3b \
+  --load-mode none --lazy-mode on \
+  -ot per_layer_token_embd=CPU \
+  -ngl 41 --n-cpu-moe 40 \
+  -c 65536 -np 1 \
+  -fa on -ctk q8_0 -ctv q8_0 \
+  --moe-cache-mib 640 --moe-cache-cpu-share 0.7 \
+  --spec-type draft-mtp --spec-draft-n-max 1 --spec-draft-n-ubatch 64 \
+  --spec-draft-type-k q8_0 --spec-draft-type-v q8_0 \
+  -t 10 -tb 10 \
+  --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 \
+  --no-context-shift --metrics \
+```
+
+then you can connect via `http://127.0.0.1:12345` (llama.cpp's webui chat) once you have pasted this to
+your terminal to begin hosting *Qwen 4* yourself.
+
+> [!WARNING]
+> Below here will be highly confusing for you to read. LLM and me just started it as personal project, so gotta clean it out abit...
+>
+> You'll need your own **llama.cpp build** with **llama-server** command to use this.
+
 ## Measured results (desktop idle 0.64 GB unless stated)
 
 | script           | ctx   | threads | pp t/s | tg t/s | server VRAM | total VRAM |
