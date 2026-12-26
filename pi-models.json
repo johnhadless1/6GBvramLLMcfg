@@ -1,0 +1,441 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "llama.cpp": {
+      "modelOverrides": {
+        "qwen4-35b-a3b": {
+          "name": "Qwen4 35B A3B",
+          "reasoning": true,
+          "contextWindow": 65536,
+          "maxTokens": 16384,
+          "input": [
+            "text"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        "qwen4-35b-a3b-128k": {
+          "name": "Qwen4 35B A3B (128k)",
+          "reasoning": true,
+          "contextWindow": 131072,
+          "maxTokens": 16384,
+          "input": [
+            "text"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        "qwen4-35b-a3b-192k": {
+          "name": "Qwen4 35B A3B (192k)",
+          "reasoning": true,
+          "contextWindow": 196608,
+          "maxTokens": 16384,
+          "input": [
+            "text"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        "qwen4-35b-a3b-vision": {
+          "name": "Qwen4 35B A3B + vision (GPU, 48k)",
+          "reasoning": true,
+          "contextWindow": 49152,
+          "maxTokens": 8192,
+          "input": [
+            "text",
+            "image"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        "qwen4-35b-a3b-vision-cpu": {
+          "name": "Qwen4 35B A3B + vision (RAM, 128k)",
+          "reasoning": true,
+          "contextWindow": 131072,
+          "maxTokens": 16384,
+          "input": [
+            "text",
+            "image"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        }
+      }
+    },
+    "qwen4": {
+      "name": "Qwen4 (PC over Tailscale)",
+      "baseUrl": "http://100.101.161.22:12345/v1",
+      "api": "openai-completions",
+      "apiKey": "14ef942395998a9857eb23bfd03a5a3337e0a62f461a8779",
+      "models": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B",
+          "reasoning": true,
+          "contextWindow": 65536,
+          "maxTokens": 16384,
+          "input": [
+            "text"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            },
+            "minimal": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "low": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "medium": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "high": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "xhigh": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-vision",
+          "name": "Qwen4 35B A3B + vision (GPU, 48k)",
+          "reasoning": true,
+          "contextWindow": 49152,
+          "maxTokens": 8192,
+          "input": [
+            "text",
+            "image"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            },
+            "minimal": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "low": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "medium": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "high": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "xhigh": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-vision-cpu",
+          "name": "Qwen4 35B A3B + vision (CPU projector, 128k)",
+          "reasoning": true,
+          "contextWindow": 131072,
+          "maxTokens": 16384,
+          "input": [
+            "text",
+            "image"
+          ],
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0
+          },
+          "samplingParamsByThinkingLevel": {
+            "off": {
+              "temperature": 0.7,
+              "top_p": 0.8,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 1.5
+            },
+            "minimal": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "low": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "medium": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "high": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            },
+            "xhigh": {
+              "temperature": 1.0,
+              "top_p": 0.95,
+              "top_k": 20,
+              "min_p": 0.0,
+              "presence_penalty": 0.0
+            }
+          },
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "openai",
+            "supportsReasoningEffort": true,
+            "maxTokensField": "max_tokens",
+            "thinkingTokenBudgetField": "thinking_budget_tokens",
+            "supportsStrictMode": false
+          }
+        }
+      ]
+    },
+  }
+}
